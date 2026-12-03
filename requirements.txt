@@ -1,0 +1,16 @@
+# Dependensi Python untuk SehatSearch
+# PyLucene 10.3.0 dipasang terpisah (lihat README.md).
+streamlit
+pandas
+numpy
+requests
+beautifulsoup4
+scikit-learn
+Sastrawi
+tqdm
+ipywidgets
+
+# Diperlukan saat menyiapkan/build PyLucene dari source
+setuptools
+build
+wheel
